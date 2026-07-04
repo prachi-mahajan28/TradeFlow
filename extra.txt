@@ -1,3 +1,3 @@
-render backend url = https://zerodha-clone-backend-l1si.onrender.com
-VErcel Frontend Deployment Link = https://zerodha-clone-9yud71v1c-prachi-mahajan28s-projects.vercel.app
-VErcel Dashboard Deployment Link= https://zerodha-clone-dashboard-pj4wq6s6s-prachi-mahajan28s-projects.vercel.app
+render backend url = https://zerodha-clone-backend-af44.onrender.com
+VErcel Frontend Deployment Link =https://zerodha-clone-frontend-virid.vercel.app
+VErcel Dashboard Deployment Link= https://zerodha-clone-dashboard-beryl-sigma.vercel.app
